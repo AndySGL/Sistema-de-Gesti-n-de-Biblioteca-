@@ -1,21 +1,33 @@
-Proyecto desarrollado en Python que permite administrar una pequeña biblioteca mediante funciones para registrar, consultar, prestar y devolver libros.
+📚 Biblioteca Digital
 
-Propósito del proyecto:
-Este repositorio contiene código que será utilizado para realizar una práctica de revisión de código (Code Review).
+Aplicación de escritorio desarrollada en Python que permite administrar una biblioteca de manera sencilla mediante una interfaz gráfica.
 
-Objetivo de la actividad:
-Identificar errores, detectar oportunidades de mejora, simplificar instrucciones y optimizar la estructura del programa.
+Funcionalidades
 
-Instrucciones:
+Agregar libros y autores.
 
-Revisar el código completo.
+Consultar los libros registrados.
 
-Identificar errores de lógica y funcionamiento.
+Buscar libros por título o autor.
 
-Mejorar la legibilidad y organización.
+Registrar préstamos y devoluciones.
 
-Proponer soluciones y optimizaciones.
+Eliminar libros.
 
-Entregar una versión corregida del código.
+Guardar automáticamente la información.
 
-Nota: El código es una versión inicial de práctica y está diseñado para ser analizado y mejorado.
+Tecnologías utilizadas
+
+Python
+
+Tkinter
+
+JSON
+
+Objetivo
+
+Crear un sistema sencillo que facilite la administración de libros y permita practicar programación, organización del código y desarrollo de interfaces gráficas.
+
+Ejecución
+
+python biblioteca.py
